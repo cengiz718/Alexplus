@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Alex Plus Laser</string>
+    <string name="brand_title">ALEX PLUS</string>
+    <string name="brand_subtitle">LASER</string>
+    <string name="safety_banner_short">BAĞIMSIZ YARDIMCI YAZILIM • LAZER KONTROLÜ YOKTUR</string>
+    <string name="safety_disclaimer_full">Bu yazılım lazer cihazının kontrol, enerji, pulse, soğutma veya acil durdurma sistemlerine erişmez ve müdahale etmez.</string>
+    <string name="non_medical_notice">Bu modül tıbbi tanı üretmez; yalnızca görüntüleme, ölçüm ve kayıt amaçlıdır.</string>
+    <string name="model_pending_badge">MODEL BEKLENİYOR</string>
+    <string name="model_pending_message">Otomatik yapay zekâ çıkarım modeli yüklü değil. Sahte analiz sonucu üretilmez; gerçek görüntü kalitesi, netlik, ışık ve kalibrasyon kontrolleri aktiftir.</string>
+</resources>

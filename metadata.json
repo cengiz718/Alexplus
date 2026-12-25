@@ -1,0 +1,6 @@
+{
+  "name": "Alex Plus Laser",
+  "description": "Bağımsız yapay zekâ destekli cilt ve kıl yoğunluğu analiz, kamera, müşteri, seans ve PDF raporlama yardımcı yazılımı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
